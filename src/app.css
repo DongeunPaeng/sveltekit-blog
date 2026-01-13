@@ -17,7 +17,7 @@ p a {
 }
 
 .menu {
-    @apply hover:underline hover:text-blue-800 rounded-md sm:text-base font-medium;
+    @apply hover:underline hover:text-blue-800 rounded-md sm:text-base;
 }
 
 .footer-links {

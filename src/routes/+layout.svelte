@@ -49,16 +49,16 @@
 				<a
 					class="my-auto menu"
 					href={`/?type=${POST_TYPE.GENERAL}`}><span
-					class={`${type === POST_TYPE.GENERAL && 'font-bold'}`}>일반</span></a>
+					class={`${type === POST_TYPE.GENERAL && 'font-semibold'}`}>일반</span></a>
 				<a class="my-auto menu"
 					 href={`/?type=${POST_TYPE.STUDY}`}><span
-					class={`${type === POST_TYPE.STUDY && 'font-bold'}`}>공부</span></a>
+					class={`${type === POST_TYPE.STUDY && 'font-semibold'}`}>공부</span></a>
 				<a class="my-auto menu"
 					 href={`/?type=${POST_TYPE.BOOK_REVIEW}`}><span
-					class={`${type === POST_TYPE.BOOK_REVIEW && 'font-bold'}`}>독서</span></a>
+					class={`${type === POST_TYPE.BOOK_REVIEW && 'font-semibold'}`}>독서</span></a>
 				<a class="my-auto menu"
 					 href={`/?type=${POST_TYPE.PHOTO}`}><span
-					class={`${type === POST_TYPE.PHOTO && 'font-bold'}`}>사진</span></a>
+					class={`${type === POST_TYPE.PHOTO && 'font-semibold'}`}>사진</span></a>
 			</div>
 
 			{#if data.verifiedUser}

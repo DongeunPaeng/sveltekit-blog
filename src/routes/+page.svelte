@@ -29,14 +29,14 @@
 	/>
 	{#if type !== POST_TYPE.PHOTO}
 		{#each filteredPost as post}
-			<div id="post_card" class="my-4">
+			<div id="post_card" class="my-6">
 				<div id="post_title">
-					<a href={`/posts/${post.id}`}>{post.title}</a>
+					<a class="text-xl underline font-medium" href={`/posts/${post.id}`}>{post.title}</a>
 				</div>
-				<div id="post_date" class="text-gray-400 text-sm mb-2">
+				<div id="post_date" class="text-gray-400 mb-2">
 					{addAge(post.created_at)}
 				</div>
-				<div id="post_preview" class="text-sm text-gray-600">
+				<div id="post_preview" class="text-gray-600">
 					{@html post.preview}
 					<a href={`/posts/${post.id}`} class="ml-1 text-sm text-gray-400 hover:text-gray-800 underline">더 보기</a>
 				</div>
