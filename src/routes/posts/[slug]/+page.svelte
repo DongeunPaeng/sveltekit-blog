@@ -28,7 +28,7 @@
 	<div class="mt-12 w-full pb-6">
 		<div class="flex justify-between">
 			<div>
-				<h1 class="text-xl text-gray-800">{data.post.title}</h1>
+				<h1 class="text-3xl font-semibold">{data.post.title}</h1>
 				<div class="text-sm text-gray-400">
 					by Dongeun Paeng
 				</div>
@@ -60,7 +60,7 @@
 				</div>
 			{/if}
 		</div>
-		<div class="mb-4 text-base text-gray-600 leading-[1.8] tracking-tight">
+		<div class="mb-4 text-lg text-gray-800 leading-[1.8] tracking-tight">
 			{@html data.post.post}
 		</div>
 
@@ -71,7 +71,7 @@
 				</p>
 				<div class="w-full my-4">
 					<div id="post_title">
-						<a data-sveltekit-reload href={`/posts/${post.id}`}>{post.title}</a>
+						<a class="text-xl underline font-medium" data-sveltekit-reload href={`/posts/${post.id}`}>{post.title}</a>
 					</div>
 					<div id="post_date" class="text-gray-400 text-sm mb-2">
 						{addAge(post.created_at)}
