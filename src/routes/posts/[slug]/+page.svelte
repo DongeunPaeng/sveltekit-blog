@@ -71,7 +71,7 @@
 				</p>
 				<div class="w-full my-4">
 					<div id="post_title">
-						<a class="text-xl underline font-medium" data-sveltekit-reload href={`/posts/${post.id}`}>{post.title}</a>
+						<a class="text-lg underline font-medium" data-sveltekit-reload href={`/posts/${post.id}`}>{post.title}</a>
 					</div>
 					<div id="post_date" class="text-gray-400 text-sm mb-2">
 						{addAge(post.created_at)}

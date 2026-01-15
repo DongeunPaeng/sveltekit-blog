@@ -31,7 +31,7 @@
 		{#each filteredPost as post}
 			<div id="post_card" class="my-6">
 				<div id="post_title">
-					<a class="text-xl underline font-medium" href={`/posts/${post.id}`}>{post.title}</a>
+					<a class="text-lg underline font-medium" href={`/posts/${post.id}`}>{post.title}</a>
 				</div>
 				<div id="post_date" class="text-gray-400 mb-2">
 					{addAge(post.created_at)}
